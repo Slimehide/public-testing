@@ -11,7 +11,75 @@
 	  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
+  <header class="site-header">
+  <nav class="navbar" aria-label="Primary">
+    <a href="index.html" class="navbar__logo" aria-label="TradeFundrr home">
+      <img src="images/logo-header.svg" alt="logo">
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="navbar__nav">
+      <span class="has-sub" tabindex="0" aria-haspopup="true">
+        Products
+        <span class="arrow"><img src="images/down-arrow.svg" alt="down-arrow"></span>
+        <div class="dropdown" role="menu" >
+          <a href="competition-page.html" data-cat="stocks">
+            <span class="thumb"><img src="images/dropdown-1.png" alt="dropdown"></span>
+            <span class="body">
+              <span class="row"><span class="title">Crypto challenge</span><span class="arrow-right"><img src="images/arrow-right.svg" alt="dropdown-arrow-right"></span></span>
+              <span class="desc">Prove your skills and get funded</span>
+            </span>
+          </a>
+          <a href="leaderboard.html" data-cat="options">
+            <span class="thumb"><img src="images/dropdown-2.png" alt="dropdown"></span>
+            <span class="body">
+              <span class="row"><span class="title">instant funding</span><span class="arrow-right"><img src="images/arrow-right.svg" alt="dropdown-arrow-right"></span></span>
+              <span class="desc">Skip the evaluation, start trading</span>
+            </span>
+          </a>
+          <a href="opt-in-page.html" data-cat="futures">
+            <span class="thumb"><img src="images/dropdown-3.png" alt="dropdown"></span>
+            <span class="body">
+              <span class="row"><span class="title">scaling program</span><span class="arrow-right"><img src="images/arrow-right.svg" alt="dropdown-arrow-right"></span></span>
+              <span class="desc">Grow your account over time</span>
+            </span>
+          </a>
+        </div>
+      </span>
+      <a href="index.html#how-it-works">How It Works</a>
+      <span class="has-sub" tabindex="0" aria-haspopup="true">
+        Competition
+        <span class="arrow"><img src="images/down-arrow.svg" alt="down-arrow"></span>
+        <div class="dropdown" role="menu" >
+          <a href="competition-page.html" data-cat="stocks">
+            <span class="thumb"><img src="images/dropdown-1.png" alt="dropdown"></span>
+            <span class="body">
+              <span class="row"><span class="title">Crypto challenge</span><span class="arrow-right"><img src="images/arrow-right.svg" alt="dropdown-arrow-right"></span></span>
+              <span class="desc">Prove your skills and get funded</span>
+            </span>
+          </a>
+          <a href="leaderboard.html" data-cat="options">
+            <span class="thumb"><img src="images/dropdown-2.png" alt="dropdown"></span>
+            <span class="body">
+              <span class="row"><span class="title">instant funding</span><span class="arrow-right"><img src="images/arrow-right.svg" alt="dropdown-arrow-right"></span></span>
+              <span class="desc">Skip the evaluation, start trading</span>
+            </span>
+          </a>
+          <a href="opt-in-page.html" data-cat="futures">
+            <span class="thumb"><img src="images/dropdown-3.png" alt="dropdown"></span>
+            <span class="body">
+              <span class="row"><span class="title">scaling program</span><span class="arrow-right"><img src="images/arrow-right.svg" alt="dropdown-arrow-right"></span></span>
+              <span class="desc">Grow your account over time</span>
+            </span>
+          </a>
+        </div>
+      </span>
+      <a href="../old-website/index.html">Stocks &amp; Options <span class="external"><img src="images/external.svg" alt="eternal"></span></a>
+    </div>
+    <a href="competition-page.html" class="regular-btn">Get Funded</a>
+  </nav>
+</header>
 
   <section class="hero main fluid">
     <div class="container">
@@ -151,7 +219,7 @@
           <p class="lead">
           What SEC registration means practically for your payout as a crypto trader: the capital behind your funded account exists within a regulated financial structure that is legally accountable to a government body. Mandatory capital requirements. Compliance infrastructure. Legal obligation to honor financial commitments. Your payout doesn't depend on a platform's current liquidity position, a protocol's correct execution, or a management team's continued good intentions. It depends on a firm that is legally required to maintain the infrastructure to pay.</p>
           <p class="lead">The result: a funded crypto account where the payout is backed by 20+ years of institutional track record. Not a whitepaper. Not a promise. A broker-dealer that has paid traders through multiple market cycles, multiple crypto booms and busts, and every condition in between.</p>
-          <a href="pages/about.html" class="glass-btn">See the programs <span class="arrow"><img src="images/btn-arrow-white.svg" alt="btn-arrow"></span></a>
+          <a href="about.html" class="glass-btn">See the programs <span class="arrow"><img src="images/btn-arrow-white.svg" alt="btn-arrow"></span></a>
         </div>
 
         <div class="institutional__card">
@@ -220,7 +288,7 @@
           <span class="small-desc">Amount TBD • Profile target TBD</span>
           <div class="price"><span class="amt">TBD</span><span class="per">/first month</span></div>
           <div class="btn-box">
-            <a href="#" class="glass-btn">Get Crypto Funding</a>
+            <a href="competition-page.html" class="glass-btn">Get Crypto Funding</a>
           </div>
           <div class="spacer"></div>
           <div class="includes">
@@ -254,7 +322,7 @@
           <span class="small-desc">Amount TBD • Profile target TDB</span>
           <div class="price"><span class="amt">TBD</span><span class="per"> /first month</span></div>
           <div class="btn-box">
-            <a href="pages/stocks.html" class="regular-btn">Get Crypto Funding <span class="arrow"><img src="images/btn-arrow.svg" alt="btn-arrow"></span></a>
+            <a href="competition-page.html" class="regular-btn">Get Crypto Funding <span class="arrow"><img src="images/btn-arrow.svg" alt="btn-arrow"></span></a>
           </div>
           <div class="spacer"></div>
           <div class="includes">
@@ -283,7 +351,7 @@
         </article>
       </div>
 
-      <a href="#" class="outline-btn">Not sure which program fits you? Talk to our team <span class="arrow"><img src="images/btn-arrow-white.svg" alt="btn-arrow"></span></a>
+      <a href="opt-in-page.html" class="outline-btn">Not sure which program fits you? Talk to our team <span class="arrow"><img src="images/btn-arrow-white.svg" alt="btn-arrow"></span></a>
     </div>
   </section>
 
@@ -402,7 +470,7 @@
       </div>
     </div>
     <div class="btn-box">
-      <a href="#" class="outline-btn">Have a rule question? Talk to our team <span class="arrow"><img src="images/btn-arrow-white.svg" alt="btn-arrow-white"></span></a>
+      <a href="opt-in-page.html" class="outline-btn">Have a rule question? Talk to our team <span class="arrow"><img src="images/btn-arrow-white.svg" alt="btn-arrow-white"></span></a>
     </div>
   </div>
 </section>
@@ -439,7 +507,7 @@
         process. <span class="accent">Here's the next step.</span></h2>
         <p class="lead">Real funded crypto capital, backed by T3 Trading Group, weekly payouts.</p>
         <div class="btns with-list">
-          <a href="#" class="regular-btn">Get crypto funding <span class="arrow"><img src="images/btn-arrow.svg" alt="btn-arrow"></span></a>
+          <a href="competition-page.html" class="regular-btn">Get crypto funding <span class="arrow"><img src="images/btn-arrow.svg" alt="btn-arrow"></span></a>
           <div class="small-list">
             <ul>
               <li><span><img src="images/check.svg" alt="check"></span> Real capital</li>
@@ -580,7 +648,7 @@
       </div>
 
       <div class="trader-payouts__controls">
-          <a href="#" class="trader-payouts__cta outline-btn">Not ready to buy yet? Stay in the loop  <span class="arrow"><img src="images/btn-arrow-white.svg" alt="arrow"></span></a>
+          <a href="opt-in-page.html" class="trader-payouts__cta outline-btn">Not ready to buy yet? Stay in the loop  <span class="arrow"><img src="images/btn-arrow-white.svg" alt="arrow"></span></a>
           <a href="#" class="trader-payouts__rating outline-btn">
             <span class="score">4.8</span>
             <span>Rating on</span>
@@ -661,7 +729,7 @@
         </div>
       </div>
       <div class="btn-box">
-        <a href="#" class="outline-btn">Learn more about how TradeFundrr works <span class="arrow"><img src="images/btn-arrow-white.svg" alt="btn-arrow"></span></a>
+        <a href="about.html" class="outline-btn">Learn more about how TradeFundrr works <span class="arrow"><img src="images/btn-arrow-white.svg" alt="btn-arrow"></span></a>
       </div>
     </div>
   </div>
@@ -681,8 +749,8 @@
         TradeFundrr crypto accounts are backed by T3 Trading Group — 20+ years of paying traders <br> through every market cycle. Your payout doesn't depend on good intentions.
       </p>
       <div class="btn-row">
-        <a href="#" class="regular-btn">Get crypto funding <span class="arrow"><img src="images/btn-arrow.svg" alt="btn-arrow"></span></a>
-        <a href="#" class="glass-btn">Not ready to buy? Stay in the loop</a>
+        <a href="competition-page.html" class="regular-btn">Get crypto funding <span class="arrow"><img src="images/btn-arrow.svg" alt="btn-arrow"></span></a>
+        <a href="opt-in-page.html" class="glass-btn">Not ready to buy? Stay in the loop</a>
       </div>
       <div class="small-list">
         <ul>
@@ -755,25 +823,25 @@
         <div class="site-footer__col">
           <h5>programs</h5>
           <ul>
-            <li><a href="#">Crypto Challenge</a></li>
-            <li><a href="#">Instant Funding</a></li>
-            <li><a href="#">Scaling Program</a></li>
+            <li><a href="index.html">Crypto Challenge</a></li>
+            <li><a href="index.html">Instant Funding</a></li>
+            <li><a href="index.html">Scaling Program</a></li>
           </ul>
         </div>
         <div class="site-footer__col">
           <h5>company</h5>
           <ul>
-            <li><a href="#">How It Works</a></li>
-            <li><a href="#">Competition</a></li>
-            <li><a href="#">Leaderboard</a></li>
-            <li><a href="#">Visit <span>tradefundrr.com</span></a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="competition-page.html">Competition</a></li>
+            <li><a href="leaderboard.html">Leaderboard</a></li>
+            <li><a href="../old-website/index.html">Visit <span>tradefundrr.com</span></a></li>
           </ul>
         </div>
         <div class="site-footer__col">
           <h5>support</h5>
           <ul>
             <li><a href="mailto:support@tradefundrr.com">support@tradefundrr.com</a></li>
-            <li><a href="#">Book a Call</a></li>
+            <li><a href="opt-in-page.html">Book a Call</a></li>
           </ul>
         </div>
       </div>

@@ -11,7 +11,75 @@
 	  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
+  <header class="site-header">
+  <nav class="navbar" aria-label="Primary">
+    <a href="index.html" class="navbar__logo" aria-label="TradeFundrr home">
+      <img src="images/logo-header.svg" alt="logo">
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="navbar__nav">
+      <span class="has-sub" tabindex="0" aria-haspopup="true">
+        Products
+        <span class="arrow"><img src="images/down-arrow.svg" alt="down-arrow"></span>
+        <div class="dropdown" role="menu" >
+          <a href="competition-page.html" data-cat="stocks">
+            <span class="thumb"><img src="images/dropdown-1.png" alt="dropdown"></span>
+            <span class="body">
+              <span class="row"><span class="title">Crypto challenge</span><span class="arrow-right"><img src="images/arrow-right.svg" alt="dropdown-arrow-right"></span></span>
+              <span class="desc">Prove your skills and get funded</span>
+            </span>
+          </a>
+          <a href="leaderboard.html" data-cat="options">
+            <span class="thumb"><img src="images/dropdown-2.png" alt="dropdown"></span>
+            <span class="body">
+              <span class="row"><span class="title">instant funding</span><span class="arrow-right"><img src="images/arrow-right.svg" alt="dropdown-arrow-right"></span></span>
+              <span class="desc">Skip the evaluation, start trading</span>
+            </span>
+          </a>
+          <a href="opt-in-page.html" data-cat="futures">
+            <span class="thumb"><img src="images/dropdown-3.png" alt="dropdown"></span>
+            <span class="body">
+              <span class="row"><span class="title">scaling program</span><span class="arrow-right"><img src="images/arrow-right.svg" alt="dropdown-arrow-right"></span></span>
+              <span class="desc">Grow your account over time</span>
+            </span>
+          </a>
+        </div>
+      </span>
+      <a href="index.html#how-it-works">How It Works</a>
+      <span class="has-sub" tabindex="0" aria-haspopup="true">
+        Competition
+        <span class="arrow"><img src="images/down-arrow.svg" alt="down-arrow"></span>
+        <div class="dropdown" role="menu" >
+          <a href="competition-page.html" data-cat="stocks">
+            <span class="thumb"><img src="images/dropdown-1.png" alt="dropdown"></span>
+            <span class="body">
+              <span class="row"><span class="title">Crypto challenge</span><span class="arrow-right"><img src="images/arrow-right.svg" alt="dropdown-arrow-right"></span></span>
+              <span class="desc">Prove your skills and get funded</span>
+            </span>
+          </a>
+          <a href="leaderboard.html" data-cat="options">
+            <span class="thumb"><img src="images/dropdown-2.png" alt="dropdown"></span>
+            <span class="body">
+              <span class="row"><span class="title">instant funding</span><span class="arrow-right"><img src="images/arrow-right.svg" alt="dropdown-arrow-right"></span></span>
+              <span class="desc">Skip the evaluation, start trading</span>
+            </span>
+          </a>
+          <a href="opt-in-page.html" data-cat="futures">
+            <span class="thumb"><img src="images/dropdown-3.png" alt="dropdown"></span>
+            <span class="body">
+              <span class="row"><span class="title">scaling program</span><span class="arrow-right"><img src="images/arrow-right.svg" alt="dropdown-arrow-right"></span></span>
+              <span class="desc">Grow your account over time</span>
+            </span>
+          </a>
+        </div>
+      </span>
+      <a href="../old-website/index.html">Stocks &amp; Options <span class="external"><img src="images/external.svg" alt="eternal"></span></a>
+    </div>
+    <a href="competition-page.html" class="regular-btn">Get Funded</a>
+  </nav>
+</header>
   <section class="hero">
     <div class="container">
       <div class="inner with-form">
@@ -111,7 +179,7 @@
     </div>
 
     <div class="btn-box">
-      <a href="#" class="outline-btn">Join now <span class="arrow"><img src="images/btn-arrow-white.svg" alt="btn-arrow"></span></a>
+      <a href="opt-in-page.html" class="outline-btn">Join now <span class="arrow"><img src="images/btn-arrow-white.svg" alt="btn-arrow"></span></a>
     </div>
 
   </div>
@@ -141,11 +209,11 @@
         </div>
 
         <div class="bottom__btn">
-          <a href="#" class="outline-btn"><span class="prefix-span"><img src="images/check-white.svg" alt="check"></span>To read the full version, join below</a>
+          <a href="opt-in-page.html" class="outline-btn"><span class="prefix-span"><img src="images/check-white.svg" alt="check"></span>To read the full version, join below</a>
         </div>
       </div>
       <div class="after-btn">
-        <a href="#" class="glass-btn">Get Competition Updates <span class="arrow"><img src="images/btn-arrow-white.svg" alt="btn-arrow"></span></a>
+        <a href="opt-in-page.html" class="glass-btn">Get Competition Updates <span class="arrow"><img src="images/btn-arrow-white.svg" alt="btn-arrow"></span></a>
       </div>
     </div>
   </section>
@@ -229,25 +297,25 @@
         <div class="site-footer__col">
           <h5>programs</h5>
           <ul>
-            <li><a href="#">Crypto Challenge</a></li>
-            <li><a href="#">Instant Funding</a></li>
-            <li><a href="#">Scaling Program</a></li>
+            <li><a href="index.html">Crypto Challenge</a></li>
+            <li><a href="index.html">Instant Funding</a></li>
+            <li><a href="index.html">Scaling Program</a></li>
           </ul>
         </div>
         <div class="site-footer__col">
           <h5>company</h5>
           <ul>
-            <li><a href="#">How It Works</a></li>
-            <li><a href="#">Competition</a></li>
-            <li><a href="#">Leaderboard</a></li>
-            <li><a href="#">Visit <span>tradefundrr.com</span></a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="competition-page.html">Competition</a></li>
+            <li><a href="leaderboard.html">Leaderboard</a></li>
+            <li><a href="../old-website/index.html">Visit <span>tradefundrr.com</span></a></li>
           </ul>
         </div>
         <div class="site-footer__col">
           <h5>support</h5>
           <ul>
             <li><a href="mailto:support@tradefundrr.com">support@tradefundrr.com</a></li>
-            <li><a href="#">Book a Call</a></li>
+            <li><a href="opt-in-page.html">Book a Call</a></li>
           </ul>
         </div>
       </div>
